@@ -124,10 +124,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/namannanda12/LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0328-odd-even-linked-list](https://github.com/namannanda12/LeetCode-Solutions/tree/master/0328-odd-even-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/namannanda12/LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0344-reverse-string](https://github.com/namannanda12/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0821-shortest-distance-to-a-character](https://github.com/namannanda12/LeetCode-Solutions/tree/master/0821-shortest-distance-to-a-character) |
 ## Queue
